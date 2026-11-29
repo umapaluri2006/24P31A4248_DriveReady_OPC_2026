@@ -101,6 +101,10 @@ os.environ["GROQ_API_KEY"] = userdata.get("GROQ_API_KEY")
 - Understanding agent execution traces.
 
 ## Author
+**Uma Naga Srinivas**
+
+GitHub: [umapaluri2006](https://github.com/umapaluri2006)
+
 **Project:** Sweet Crumbs Home Bakery – AI Agent  
 **Environment:** Google Colab  
 **Language:** Python
